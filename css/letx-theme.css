@@ -2048,6 +2048,37 @@ a.is-disabled {
   margin-left: 2px;
 }
 
+/* Keep long prices (e.g. "Rs. 29,900") inside the card and the period text readable on hover */
+.price-section .price-value-row {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.price-section .price-block .inner-box .price .pricing-amount:not(.contact-text) {
+  font-size: clamp(28px, 2.9vw, 38px);
+  max-width: 100%;
+}
+
+/* "Contact Our Team" label (Advanced card): keep original size, allow wrapping, hide empty period */
+.price-section .price-block .inner-box .price .pricing-amount.contact-text {
+  font-size: 22px;
+  white-space: normal;
+  text-align: center;
+}
+
+.price-section .price-block .inner-box .price .pricing-period:empty {
+  display: none;
+}
+
+.price-section .price-block .inner-box .price .pricing-period,
+.price-section .price-block .inner-box:hover .price .pricing-period,
+.price-section .price-block .inner-box:hover .price sub {
+  color: #5d7188 !important;
+  opacity: 1 !important;
+  margin-right: 0;
+  font-size: 14px;
+}
+
 .price-badge-note {
   display: inline-flex;
   align-items: center;

@@ -728,7 +728,7 @@
             	
                 <!--Price Block: Desktop-->
                 <div class="price-block col-md-3 col-sm-6 col-xs-12">
-                	<div class="inner-box" data-billing-type="one-time" data-monthly-price="$119" data-annual-price="$119" data-price-suffix="/one-time">
+                	<div class="inner-box" data-billing-type="one-time" data-monthly-key="desktop" data-annual-key="desktop" data-price-suffix="/one-time">
                     	<div class="upper-box">
                         	<div class="title">Desktop</div>
                             <div class="sub-title">100% Offline POS System</div>
@@ -736,7 +736,7 @@
                         <div class="price">
                             <span class="price-tag-sub">One-Time Payment</span>
                             <div class="price-value-row">
-                                <span class="pricing-amount">$119</span><sub class="pricing-period">/one-time</sub>
+                                <span class="pricing-amount"><span data-price="desktop">$119</span></span><sub class="pricing-period">/one-time</sub>
                             </div>
                         </div>
                         <div class="price-badge-note">Single Payment &bull; 1 Device</div>
@@ -755,7 +755,7 @@
                 
                 <!--Price Block: Essential-->
                 <div class="price-block col-md-3 col-sm-6 col-xs-12">
-                	<div class="inner-box" data-billing-type="subscription" data-monthly-price="$11" data-annual-price="$91" data-price-suffix="/mo">
+                	<div class="inner-box" data-billing-type="subscription" data-monthly-key="essentialMonthly" data-annual-key="essentialAnnual" data-price-suffix="/mo">
                     	<div class="upper-box">
                         	<div class="title">Essential</div>
                             <div class="sub-title">Complete Cloud ERP &amp; POS</div>
@@ -763,7 +763,7 @@
                         <div class="price">
                             <span class="price-tag-sub">Starting from</span>
                             <div class="price-value-row">
-                                <span class="pricing-amount">$11</span><sub class="pricing-period">/mo</sub>
+                                <span class="pricing-amount"><span data-price="essentialMonthly">$11</span></span><sub class="pricing-period">/mo</sub>
                             </div>
                         </div>
                         <div class="price-badge-note setup-included">Starting Price &bull; Setup Included</div>
@@ -782,7 +782,7 @@
                 
                 <!--Price Block: Core-->
                 <div class="price-block col-md-3 col-sm-6 col-xs-12">
-                	<div class="inner-box" data-billing-type="subscription" data-monthly-price="$19" data-annual-price="$169" data-price-suffix="/mo">
+                	<div class="inner-box" data-billing-type="subscription" data-monthly-key="coreMonthly" data-annual-key="coreAnnual" data-price-suffix="/mo">
                     	<div class="upper-box">
                         	<div class="title">Core</div>
                             <div class="sub-title">Managed &amp; Customized ERP</div>
@@ -790,10 +790,10 @@
                         <div class="price">
                             <span class="price-tag-sub">Starting from</span>
                             <div class="price-value-row">
-                                <span class="pricing-amount">$19</span><sub class="pricing-period">/mo</sub>
+                                <span class="pricing-amount"><span data-price="coreMonthly">$19</span></span><sub class="pricing-period">/mo</sub>
                             </div>
                         </div>
-                        <div class="price-badge-note init-fee">Starting Price &bull; +$359 Initial Setup</div>
+                        <div class="price-badge-note init-fee">Starting Price &bull; +<span data-price="coreSetup">$359</span> Initial Setup</div>
                         <ul class="price-features-list">
                         	<li><span class="check-icon">&#10003;</span> Customized ERP Workflows</li>
                             <li><span class="check-icon">&#10003;</span> Managed Cloud Hosting</li>
@@ -1063,6 +1063,7 @@
 <script src="js/site-config.js" defer></script>
 <script src="js/site-config-apply.js" defer></script>
 <script src="js/letx-hero.js" defer></script>
+<script src="js/pricing-config.js" defer></script>
 <script src="js/pricing-toggle.js" defer></script>
 <script src="js/contentful-config.js" defer></script>
 <script src="js/blog-manifest.js" defer></script>

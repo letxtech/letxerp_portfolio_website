@@ -256,7 +256,7 @@
             	
                 <!--Price Block: Desktop-->
                 <div class="price-block col-md-3 col-sm-6 col-xs-12">
-                	<div class="inner-box" data-billing-type="one-time" data-monthly-price="$119" data-annual-price="$119" data-price-suffix="/one-time">
+                	<div class="inner-box" data-billing-type="one-time" data-monthly-key="desktop" data-annual-key="desktop" data-price-suffix="/one-time">
                     	<div class="upper-box">
                         	<div class="title">Desktop</div>
                             <div class="sub-title">100% Offline POS System</div>
@@ -264,7 +264,7 @@
                         <div class="price">
                             <span class="price-tag-sub">One-Time Payment</span>
                             <div class="price-value-row">
-                                <span class="pricing-amount">$119</span><sub class="pricing-period">/one-time</sub>
+                                <span class="pricing-amount"><span data-price="desktop">$119</span></span><sub class="pricing-period">/one-time</sub>
                             </div>
                         </div>
                         <div class="price-badge-note">Single Payment &bull; 1 Device</div>
@@ -283,7 +283,7 @@
                 
                 <!--Price Block: Essential-->
                 <div class="price-block col-md-3 col-sm-6 col-xs-12">
-                	<div class="inner-box" data-billing-type="subscription" data-monthly-price="$11" data-annual-price="$91" data-price-suffix="/mo">
+                	<div class="inner-box" data-billing-type="subscription" data-monthly-key="essentialMonthly" data-annual-key="essentialAnnual" data-price-suffix="/mo">
                     	<div class="upper-box">
                         	<div class="title">Essential</div>
                             <div class="sub-title">Complete Cloud ERP &amp; POS</div>
@@ -291,7 +291,7 @@
                         <div class="price">
                             <span class="price-tag-sub">Starting from</span>
                             <div class="price-value-row">
-                                <span class="pricing-amount">$11</span><sub class="pricing-period">/mo</sub>
+                                <span class="pricing-amount"><span data-price="essentialMonthly">$11</span></span><sub class="pricing-period">/mo</sub>
                             </div>
                         </div>
                         <div class="price-badge-note setup-included">Starting Price &bull; Setup Included</div>
@@ -310,7 +310,7 @@
                 
                 <!--Price Block: Core-->
                 <div class="price-block col-md-3 col-sm-6 col-xs-12">
-                	<div class="inner-box" data-billing-type="subscription" data-monthly-price="$19" data-annual-price="$169" data-price-suffix="/mo">
+                	<div class="inner-box" data-billing-type="subscription" data-monthly-key="coreMonthly" data-annual-key="coreAnnual" data-price-suffix="/mo">
                     	<div class="upper-box">
                         	<div class="title">Core</div>
                             <div class="sub-title">Managed &amp; Customized ERP</div>
@@ -318,10 +318,10 @@
                         <div class="price">
                             <span class="price-tag-sub">Starting from</span>
                             <div class="price-value-row">
-                                <span class="pricing-amount">$19</span><sub class="pricing-period">/mo</sub>
+                                <span class="pricing-amount"><span data-price="coreMonthly">$19</span></span><sub class="pricing-period">/mo</sub>
                             </div>
                         </div>
-                        <div class="price-badge-note init-fee">Starting Price &bull; +$359 Initial Setup</div>
+                        <div class="price-badge-note init-fee">Starting Price &bull; +<span data-price="coreSetup">$359</span> Initial Setup</div>
                         <ul class="price-features-list">
                         	<li><span class="check-icon">&#10003;</span> Customized ERP Workflows</li>
                             <li><span class="check-icon">&#10003;</span> Managed Cloud Hosting</li>
@@ -374,7 +374,7 @@
             </div>
 
             <!--Desktop Detail Block-->
-            <div class="package-detail-block" id="desktop-detail" data-billing-type="one-time" data-monthly-price="$119" data-annual-price="$119" data-price-suffix="/one-time">
+            <div class="package-detail-block" id="desktop-detail" data-billing-type="one-time" data-monthly-key="desktop" data-annual-key="desktop" data-price-suffix="/one-time">
                 <div class="package-header-banner">
                     <div class="package-header-left">
                         <div class="package-icon"><span class="fa fa-desktop"></span></div>
@@ -387,7 +387,7 @@
                     <div class="package-header-right">
                         <div class="package-price-box">
                             <span class="price-caption">One-Time Fixed Price</span>
-                            <div class="package-price"><span class="pricing-amount">$119</span><sub class="pricing-period">/one-time</sub></div>
+                            <div class="package-price"><span class="pricing-amount"><span data-price="desktop">$119</span></span><sub class="pricing-period">/one-time</sub></div>
                             <span class="package-terms-note">1 Device License &bull; Lifetime Use &bull; No Monthly Fees</span>
                         </div>
                         <a href="#" data-site-href="whatsapp" target="_blank" rel="noopener" class="theme-btn btn-style-one package-cta-btn">Get Desktop POS</a>
@@ -404,7 +404,7 @@
                     </div>
 
                     <div class="package-info-col">
-                        <h4><span class="fa fa-check-circle"></span> What is Included in the $119 Price</h4>
+                        <h4><span class="fa fa-check-circle"></span> What is Included in the <span data-price="desktop">$119</span> Price</h4>
                         <ul class="package-check-list">
                             <li><strong>Full POS Software License:</strong> Permanent lifetime license for 1 computer.</li>
                             <li><strong>Fast Counter Checkout:</strong> Instant barcode scanning, multiple payment methods, and receipt printing.</li>
@@ -413,13 +413,13 @@
                         </ul>
 
                         <h4><span class="fa fa-info-circle"></span> Optional Extensions &amp; Additions</h4>
-                        <p class="text-muted">Additional computer devices require an additional device license ($119/device). POS hardware (receipt printers, barcode scanners, cash drawers) is supported standard and supplied or connected independently. Comparing offline vs. cloud tiers? Read our <a href="blog-detail.html?slug=starter-erp-vs-odoo-erp">Desktop &amp; Essential POS vs Core Odoo guide</a>, or <a href="contact.html">contact our Sri Lanka team</a> for LKR quotations and multi-branch sync.</p>
+                        <p class="text-muted">Additional computer devices require an additional device license (<span data-price="desktop">$119</span>/device). POS hardware (receipt printers, barcode scanners, cash drawers) is supported standard and supplied or connected independently. Comparing offline vs. cloud tiers? Read our <a href="blog-detail.html?slug=starter-erp-vs-odoo-erp">Desktop &amp; Essential POS vs Core Odoo guide</a>, or <a href="contact.html">contact our Sri Lanka team</a> for LKR quotations and multi-branch sync.</p>
                     </div>
                 </div>
             </div>
 
             <!--Essential Detail Block-->
-            <div class="package-detail-block" id="essential-detail" data-billing-type="subscription" data-monthly-price="$11" data-annual-price="$91" data-price-suffix="/mo">
+            <div class="package-detail-block" id="essential-detail" data-billing-type="subscription" data-monthly-key="essentialMonthly" data-annual-key="essentialAnnual" data-price-suffix="/mo">
                 <div class="package-header-banner">
                     <div class="package-header-left">
                         <div class="package-icon"><span class="fa fa-cloud"></span></div>
@@ -432,8 +432,8 @@
                     <div class="package-header-right">
                         <div class="package-price-box">
                             <span class="price-caption">Starting Subscription</span>
-                            <div class="package-price"><span class="pricing-amount">$11</span><sub class="pricing-period">/mo</sub></div>
-                            <span class="package-terms-note">Annual Billing: $91/yr &bull; Standard Setup Included</span>
+                            <div class="package-price"><span class="pricing-amount"><span data-price="essentialMonthly">$11</span></span><sub class="pricing-period">/mo</sub></div>
+                            <span class="package-terms-note">Annual Billing: <span data-price="essentialAnnual">$91</span>/yr &bull; Standard Setup Included</span>
                         </div>
                         <a href="#" data-site-href="whatsapp" target="_blank" rel="noopener" class="theme-btn btn-style-one package-cta-btn">Start Essential</a>
                     </div>
@@ -464,7 +464,7 @@
             </div>
 
             <!--Core Detail Block-->
-            <div class="package-detail-block" id="core-detail" data-billing-type="subscription" data-monthly-price="$19" data-annual-price="$169" data-price-suffix="/mo">
+            <div class="package-detail-block" id="core-detail" data-billing-type="subscription" data-monthly-key="coreMonthly" data-annual-key="coreAnnual" data-price-suffix="/mo">
                 <div class="package-header-banner">
                     <div class="package-header-left">
                         <div class="package-icon"><span class="fa fa-cogs"></span></div>
@@ -477,8 +477,8 @@
                     <div class="package-header-right">
                         <div class="package-price-box">
                             <span class="price-caption">Starting Subscription</span>
-                            <div class="package-price"><span class="pricing-amount">$19</span><sub class="pricing-period">/mo</sub></div>
-                            <span class="package-terms-note">+$359 Initial Setup &bull; Annual Billing: $169/yr</span>
+                            <div class="package-price"><span class="pricing-amount"><span data-price="coreMonthly">$19</span></span><sub class="pricing-period">/mo</sub></div>
+                            <span class="package-terms-note">+<span data-price="coreSetup">$359</span> Initial Setup &bull; Annual Billing: <span data-price="coreAnnual">$169</span>/yr</span>
                         </div>
                         <a href="#" data-site-href="whatsapp" target="_blank" rel="noopener" class="theme-btn btn-style-one package-cta-btn">Deploy Core</a>
                     </div>
@@ -494,7 +494,7 @@
                     </div>
 
                     <div class="package-info-col">
-                        <h4><span class="fa fa-check-circle"></span> What the $359 Initial Setup Includes</h4>
+                        <h4><span class="fa fa-check-circle"></span> What the <span data-price="coreSetup">$359</span> Initial Setup Includes</h4>
                         <ul class="package-check-list">
                             <li><strong>Business Process Mapping:</strong> Tailoring Odoo or custom ERP workflows to match your exact sales, purchase, and stock rules.</li>
                             <li><strong>Custom Document Layouts:</strong> Branded design for invoices, delivery slips, quotations, and purchase orders.</li>
@@ -503,7 +503,7 @@
                         </ul>
 
                         <h4><span class="fa fa-info-circle"></span> Transparent Pricing Notes &amp; Additional Charges</h4>
-                        <p class="text-muted">Subscription starting at $19/mo ($169/yr) covers managed hosting and core operational modules. Additional charges may apply for custom Odoo module development, specialized third-party integrations, extra branches, larger user counts, and tailored support SLAs.</p>
+                        <p class="text-muted">Subscription starting at <span data-price="coreMonthly">$19</span>/mo (<span data-price="coreAnnual">$169</span>/yr) covers managed hosting and core operational modules. Additional charges may apply for custom Odoo module development, specialized third-party integrations, extra branches, larger user counts, and tailored support SLAs.</p>
                     </div>
                 </div>
             </div>
@@ -586,9 +586,9 @@
                         </tr>
                         <tr>
                             <td>Pricing Structure</td>
-                            <td><strong>$119 One-Time</strong></td>
-                            <td><strong>$11/mo ($91/yr)</strong></td>
-                            <td><strong>+$359 Setup, $19/mo</strong></td>
+                            <td><strong><span data-price="desktop">$119</span> One-Time</strong></td>
+                            <td><strong><span data-price="essentialMonthly">$11</span>/mo (<span data-price="essentialAnnual">$91</span>/yr)</strong></td>
+                            <td><strong>+<span data-price="coreSetup">$359</span> Setup, <span data-price="coreMonthly">$19</span>/mo</strong></td>
                             <td class="highlight-col"><strong>Custom Quotation</strong></td>
                         </tr>
                         <tr>
@@ -669,7 +669,7 @@
                             <td>Implementation &amp; Onboarding</td>
                             <td>Remote Setup Support</td>
                             <td>Included in Plan</td>
-                            <td><span class="table-check">&#10003;</span> Dedicated ($359 Setup)</td>
+                            <td><span class="table-check">&#10003;</span> Dedicated (<span data-price="coreSetup">$359</span> Setup)</td>
                             <td class="highlight-col"><span class="table-check">&#10003;</span> Executive Project Delivery</td>
                         </tr>
                         <tr>
@@ -711,15 +711,15 @@
                 <div class="col-md-6 col-sm-12">
                     <div class="faq-item">
                         <h3><span class="faq-q">Q:</span> Are there any recurring monthly fees for the Desktop package?</h3>
-                        <p>No. The Desktop package is a fixed $119 one-time payment for one computer license with remote installation support and zero monthly subscription fees.</p>
+                        <p>No. The Desktop package is a fixed <span data-price="desktop">$119</span> one-time payment for one computer license with remote installation support and zero monthly subscription fees.</p>
                     </div>
                     <div class="faq-item">
                         <h3><span class="faq-q">Q:</span> Why are Essential and Core listed with starting from prices?</h3>
                         <p>Businesses differ in branch count, user seats, hosting needs, and custom workflows. Starting prices give an accessible baseline while final pricing scales transparently with your scope. You can also explore real <a href="portfolio-1.html">ERP client projects</a> to see how packages fit.</p>
                     </div>
                     <div class="faq-item">
-                        <h3><span class="faq-q">Q:</span> What is covered under the Core package's $359 initial setup fee?</h3>
-                        <p>The $359 initial setup covers ERP consulting and business process mapping, branded invoice and quotation templates, user role permissions, data onboarding support, and team training.</p>
+                        <h3><span class="faq-q">Q:</span> What is covered under the Core package's <span data-price="coreSetup">$359</span> initial setup fee?</h3>
+                        <p>The <span data-price="coreSetup">$359</span> initial setup covers ERP consulting and business process mapping, branded invoice and quotation templates, user role permissions, data onboarding support, and team training.</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-sm-12">
@@ -856,6 +856,7 @@
 <script src="js/wow.js" defer></script>
 <script src="js/site-config.js" defer></script>
 <script src="js/site-config-apply.js" defer></script>
+<script src="js/pricing-config.js" defer></script>
 <script src="js/pricing-toggle.js" defer></script>
 <script src="js/script.js" defer></script>
 </body>

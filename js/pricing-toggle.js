@@ -1,6 +1,10 @@
 (function ($) {
   "use strict";
 
+  function fmt(key) {
+    return window.LetxPricing ? window.LetxPricing.format(key) : "";
+  }
+
   function updatePricing(mode) {
     var standardSuffix = mode === "annual" ? "/yr" : "/mo";
 
@@ -12,7 +16,7 @@
 
       // 1. Desktop: Fixed One-Time Price ($119), NEVER changes on toggle
       if (billingType === "one-time") {
-        $card.find(".pricing-amount").text("$119");
+        $card.find(".pricing-amount").text(fmt($card.data("monthly-key") || "desktop"));
         $card.find(".pricing-period, sub.pricing-period, .package-price sub").text("/one-time");
         return;
       }
@@ -26,7 +30,8 @@
       }
 
       // 3. Essential & Core: Starting Subscription Prices ($11/mo vs $91/yr, $19/mo vs $169/yr)
-      var price = mode === "annual" ? $card.data("annual-price") : $card.data("monthly-price");
+      var key = mode === "annual" ? $card.data("annual-key") : $card.data("monthly-key");
+      var price = key ? fmt(key) : "";
       var suffix = standardSuffix;
 
       if (price) {
@@ -47,5 +52,6 @@
 
   $(function () {
     updatePricing("monthly");
+    if (window.LetxPricing) window.LetxPricing.applyStatic();
   });
 })(window.jQuery);
