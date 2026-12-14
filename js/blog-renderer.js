@@ -178,31 +178,43 @@
     script.type = "application/ld+json";
     script.text = JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      headline: blog.title,
-      url: url,
-      description: blog.description,
-      image: new URL(blog.cover, "https://letxerp.com/").href,
-      datePublished: blog.date,
-      dateModified: blog.date,
-      author: {
-        "@type": "Organization",
-        name: blog.author,
-        url: "https://letxerp.com/"
-      },
-      publisher: {
-        "@type": "Organization",
-        name: "LetX Technologies",
-        url: "https://letxerp.com/",
-        logo: {
-          "@type": "ImageObject",
-          url: "https://letxerp.com/images/letx/letx-logo-full-white.png"
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          headline: blog.title,
+          url: url,
+          description: blog.description,
+          image: new URL(blog.cover, "https://letxerp.com/").href,
+          datePublished: blog.date,
+          dateModified: blog.date,
+          author: {
+            "@type": "Organization",
+            name: blog.author,
+            url: "https://letxerp.com/"
+          },
+          publisher: {
+            "@type": "Organization",
+            name: "LetX Technologies",
+            url: "https://letxerp.com/",
+            logo: {
+              "@type": "ImageObject",
+              url: "https://letxerp.com/images/letx/letx-logo-full-white.png"
+            }
+          },
+          mainEntityOfPage: {
+            "@type": "WebPage",
+            "@id": url
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://letxerp.com/" },
+            { "@type": "ListItem", position: 2, name: "Blog", item: "https://letxerp.com/blog-2.html" },
+            { "@type": "ListItem", position: 3, name: blog.title, item: url }
+          ]
         }
-      },
-      mainEntityOfPage: {
-        "@type": "WebPage",
-        "@id": url
-      }
+      ]
     });
     if (!existing) {
       document.head.appendChild(script);
@@ -280,6 +292,15 @@
     setMeta("twitter:image", absoluteCover);
     setCanonical(currentUrl);
     setJsonLd(blog, currentUrl);
+
+    var bannerH1 = document.querySelector(".page-title h1");
+    if (bannerH1) {
+      bannerH1.textContent = blog.title;
+    }
+    var breadcrumbCurrent = document.querySelector(".page-breadcrumb li:last-child");
+    if (breadcrumbCurrent) {
+      breadcrumbCurrent.textContent = blog.title;
+    }
 
     container.innerHTML = [
       '<div class="inner-box">',
